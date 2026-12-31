@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antes de acreditar num número: checklist</title>
+<meta name="description" content="Dez perguntas para fazer antes de decidir com um número: fonte, média, comparação, margem de erro e o que muda na decisão.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="pagina">
+<header><a href="index.html">Leia o número antes de decidir</a><a href="checklist.html">Checklist</a></header>
+<main>
+<h1>Antes de acreditar num número</h1>
+<p class="abre">Dez perguntas para levar à reunião. A primeira sem resposta já diz onde parar.</p>
+<p class="tela">Pense num número que chegou até você nesta semana e marque o que sabe responder. Nada do que você marca sai desta página.</p>
+<form id="lista">
+<h2>O que é o número</h2>
+<fieldset data-q="De onde veio e o que entra na conta?"><legend>1. De onde veio e o que entra na conta?</legend><p>Se ninguém sabe dizer a fonte e a definição, ainda não é informação.</p><div class="opcoes"><label><input type="radio" name="q1" value="sim">Sei responder</label><label><input type="radio" name="q1" value="nao">Não sei</label><label><input type="radio" name="q1" value="na">Não se aplica</label></div></fieldset>
+<fieldset data-q="É total ou é taxa?"><legend>2. É total ou é taxa?</legend><p>Total mede tamanho. Para comparar, divida: por habitante, por domicílio, por dia.</p><div class="opcoes"><label><input type="radio" name="q2" value="sim">Sei responder</label><label><input type="radio" name="q2" value="nao">Não sei</label><label><input type="radio" name="q2" value="na">Não se aplica</label></div></fieldset>
+<fieldset data-q="É a média de quem?"><legend>3. É a média de quem?</legend><p>Peça o número separado por grupo. O Ideb de 2023 deu 6,0 nos anos iniciais; só na rede pública, 5,7.</p><div class="opcoes"><label><input type="radio" name="q3" value="sim">Sei responder</label><label><input type="radio" name="q3" value="nao">Não sei</label><label><input type="radio" name="q3" value="na">Não se aplica</label></div></fieldset>
+<fieldset data-q="Qual é o caso típico, e qual é o pior?"><legend>4. Qual é o caso típico, e qual é o pior?</legend><p>Se 80% das pessoas esperam 2 dias e 20% esperam 140, a média é de 30 dias. Ninguém esperou 30 dias.</p><div class="opcoes"><label><input type="radio" name="q4" value="sim">Sei responder</label><label><input type="radio" name="q4" value="nao">Não sei</label><label><input type="radio" name="q4" value="na">Não se aplica</label></div></fieldset>
+<h2>Com o que está sendo comparado</h2>
+<fieldset data-q="A comparação é justa?"><legend>5. A comparação é justa?</legend><p>Mesma definição, mesma época do ano, mesmo tamanho de grupo. Se o jeito de medir mudou no meio, são dois números diferentes.</p><div class="opcoes"><label><input type="radio" name="q5" value="sim">Sei responder</label><label><input type="radio" name="q5" value="nao">Não sei</label><label><input type="radio" name="q5" value="na">Não se aplica</label></div></fieldset>
+<fieldset data-q="Se é dinheiro, a inflação foi descontada?"><legend>6. Se é dinheiro, a inflação foi descontada?</legend><p>De 2010 a 2025, o litro da água mineral quase dobrou de preço. Descontada a inflação, ficou 17,3% mais barato.</p><div class="opcoes"><label><input type="radio" name="q6" value="sim">Sei responder</label><label><input type="radio" name="q6" value="nao">Não sei</label><label><input type="radio" name="q6" value="na">Não se aplica</label></div></fieldset>
+<h2>Quanto dá para confiar</h2>
+<fieldset data-q="Quem ficou de fora?"><legend>7. Quem ficou de fora?</legend><p>Quem não respondeu não disse que gostou. Muita resposta não conserta uma escolha torta de quem foi ouvido.</p><div class="opcoes"><label><input type="radio" name="q7" value="sim">Sei responder</label><label><input type="radio" name="q7" value="nao">Não sei</label><label><input type="radio" name="q7" value="na">Não se aplica</label></div></fieldset>
+<fieldset data-q="Qual é a margem de erro?"><legend>8. Qual é a margem de erro?</legend><p>Vale para toda pesquisa por amostra. Se a diferença cabe na margem, talvez nada tenha mudado.</p><div class="opcoes"><label><input type="radio" name="q8" value="sim">Sei responder</label><label><input type="radio" name="q8" value="nao">Não sei</label><label><input type="radio" name="q8" value="na">Não se aplica</label></div></fieldset>
+<h2>O que fazer com ele</h2>
+<fieldset data-q="O que mais mudou na mesma época?"><legend>9. O que mais mudou na mesma época?</legend><p>Duas coisas andarem juntas não prova que uma causou a outra.</p><div class="opcoes"><label><input type="radio" name="q9" value="sim">Sei responder</label><label><input type="radio" name="q9" value="nao">Não sei</label><label><input type="radio" name="q9" value="na">Não se aplica</label></div></fieldset>
+<fieldset data-q="O que eu faria diferente se o número fosse outro?"><legend>10. O que eu faria diferente se o número fosse outro?</legend><p>Se a resposta é “nada”, o número é enfeite.</p><div class="opcoes"><label><input type="radio" name="q10" value="sim">Sei responder</label><label><input type="radio" name="q10" value="nao">Não sei</label><label><input type="radio" name="q10" value="na">Não se aplica</label></div></fieldset>
+</form>
+<section class="quadro tela" aria-live="polite"><h2 style="margin-top:0">O que falta perguntar</h2><div id="falta"></div>
+<div class="botoes"><button class="forte" id="copiar" type="button">Copiar perguntas</button><button id="imprimir" type="button">Imprimir</button><button id="limpar" type="button">Limpar</button></div><p class="saida" id="aviso" style="min-height:1.6em"></p></section>
+<p class="nota">Fontes: <a href="https://download.inep.gov.br/ideb/apresentacao_ideb_2023.pdf">Inep, Ideb 2023</a>; <a href="https://todospelaeducacao.org.br/wordpress/wp-content/uploads/2024/08/todos-pela-educacao-destaques-ideb-e-saeb-2023.pdf">Todos Pela Educação</a>; <a href="https://theoalbuquerque.com.br/blog/agua-mineral-preco-real/">preço da água mineral</a>. A fila de 30 dias é um exemplo inventado.</p>
+</main>
+<footer>Théo Albuquerque de Paula, <a href="https://theoalbuquerque.com.br">theoalbuquerque.com.br</a>. Texto sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a>.</footer>
+</div>
+<script src="checklist.js"></script>
+</body>
+</html>

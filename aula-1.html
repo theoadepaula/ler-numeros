@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A média não mora em lugar nenhum: aula 1</title>
+<meta name="description" content="Aula interativa sobre média, mediana e desigualdade entre casos, com o Ideb das escolas públicas do Distrito Federal.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="pagina">
+<header><a href="index.html">Leia o número antes de decidir</a><a href="checklist.html">Checklist</a></header>
+<main>
+<h1>A média não mora em lugar nenhum</h1>
+<p class="abre">A meta foi batida. Para quem?</p>
+<p>O Ideb de 2023 deu <a href="https://download.inep.gov.br/ideb/apresentacao_ideb_2023.pdf">6,0 nos anos iniciais do fundamental</a>, e a notícia foi que o Brasil tinha batido a meta. O número junta escola pública e particular. Só na rede pública, <a href="https://todospelaeducacao.org.br/wordpress/wp-content/uploads/2024/08/todos-pela-educacao-destaques-ideb-e-saeb-2023.pdf">era 5,7, abaixo da meta dela, de 5,8</a>.</p>
+<p>Trabalhei com dados de educação no MEC e sempre desconfio quando vejo só a média. Ela diz como vai o conjunto, e muita gente a lê como se falasse da escola do bairro.</p>
+
+<h2>Mexa na fila</h2>
+<p>Dez pessoas esperam por um serviço. A maioria é atendida em 2 dias. Mude quantas ficam presas na fila, e por quanto tempo.</p>
+<div class="quadro">
+<label for="presas" class="linha">Pessoas presas na fila <b id="v-presas"></b></label><input type="range" id="presas" min="0" max="10" value="2">
+<label for="dias" class="linha">Dias que elas esperam <b id="v-dias"></b></label><input type="range" id="dias" min="2" max="200" step="2" value="140">
+<svg id="fila" viewBox="0 0 600 150" role="img" aria-label="Espera de cada uma das dez pessoas, com a média marcada"></svg>
+<div class="medidas"><div><b id="m-media"></b>média, em dias</div><div><b id="m-mediana"></b>mediana, em dias</div><div><b id="m-pior"></b>pior caso, em dias</div></div>
+<p class="saida" id="f-texto" aria-live="polite"></p>
+</div>
+<p>A <strong>média</strong> soma tudo e divide pela quantidade. A <strong>mediana</strong> põe os casos em ordem e pega o do meio: é o caso típico. Quando as duas se afastam, há gente numa ponta puxando a conta.</p>
+<p>Leve as pessoas presas de 4 para 6. A mediana salta de uma vez, porque o caso do meio mudou de lado. Ela também esconde coisa: com 4 pessoas esperando 140 dias, continua dizendo 2. Por isso o pior caso entra na conversa.</p>
+
+<h2>Agora com escolas de verdade</h2>
+<p>Em 2025, <span class="num">335</span> escolas públicas estaduais do Distrito Federal tiveram Ideb nos anos iniciais. A média delas é <span class="num">6,0</span>. Cada ponto abaixo é uma escola. Sorteie uma, como se fosse a do seu bairro.</p>
+<div class="quadro">
+<svg id="escolas" viewBox="0 0 600 270" role="img" aria-label="Distribuição do Ideb 2025 de 335 escolas, de 4,5 a 7,7, com a média em 6,0"></svg>
+<div class="botoes"><button class="forte" id="sortear" type="button">Sortear uma escola</button></div>
+<p class="saida" id="e-texto" aria-live="polite"></p>
+</div>
+<p>As escolas vão de 4,5 a 7,7. A média está certa, e quase nenhuma escola é a média: só 20 das 335 têm exatamente 6,0. Quem decide onde pôr reforço precisa da figura inteira, e não do número do meio.</p>
+<p>Falta uma informação na figura: outras 91 escolas da rede não têm resultado nesse ano, e a média não fala delas. A aula 3 trata de quem fica de fora.</p>
+<p class="nota">Média simples das escolas, sem levar em conta o número de alunos; não é o Ideb oficial da rede. Dados: <a href="https://data.se.df.gov.br">Secretaria de Educação do DF</a>, CC BY.</p>
+
+<h2>Exercício</h2>
+<p>Dez pessoas esperaram, em dias: 2, 2, 2, 2, 2, 2, 2, 2, 140, 140. Qual é a média? E a mediana?</p>
+<form class="quadro" id="exercicio"><div class="campos"><label>Média<input type="text" inputmode="decimal" id="r-media" autocomplete="off"></label><label>Mediana<input type="text" inputmode="decimal" id="r-mediana" autocomplete="off"></label></div>
+<div class="botoes"><button class="forte" type="submit">Conferir</button></div><p class="saida" id="r-texto" aria-live="polite"></p></form>
+<p>Com os dois números na mão, escreva uma frase para o seu chefe. Depois compare com esta.</p>
+<details><summary>Ver uma resposta possível</summary><p>“A maioria é atendida em 2 dias, mas duas em cada dez pessoas esperam 140. A média de 30 dias não descreve ninguém: precisamos olhar esses casos.”</p></details>
+
+<h2>O que levar daqui</h2>
+<p>Duas perguntas do <a href="checklist.html">checklist</a>: “é a média de quem?” e “qual é o caso típico, e qual é o pior?”.</p>
+<p>Para continuar lendo: <a href="https://theoalbuquerque.com.br/blog/alem-da-media/">Além da média</a>.</p>
+</main>
+<footer>Théo Albuquerque de Paula, <a href="https://theoalbuquerque.com.br">theoalbuquerque.com.br</a>. Texto sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a>.</footer>
+</div>
+<script src="dados/ideb_df_2025.js"></script>
+<script src="aula-1.js"></script>
+</body>
+</html>
