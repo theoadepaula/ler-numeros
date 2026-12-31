@@ -1,9 +1,3 @@
-const $ = (id) => document.getElementById(id);
-const br = (x, d = 1) => x.toLocaleString("pt-BR", { maximumFractionDigits: d });
-const br1 = (x) => x.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const media = (v) => v.reduce((a, b) => a + b, 0) / v.length;
-const mediana = (v) => { const o = [...v].sort((a, b) => a - b), m = o.length / 2; return o.length % 2 ? o[Math.floor(m)] : (o[m - 1] + o[m]) / 2; };
-
 // A fila de dez pessoas
 function fila() {
   const k = +$("presas").value, d = +$("dias").value, v = [...Array(10 - k).fill(2), ...Array(k).fill(d)];
@@ -38,7 +32,7 @@ $("sortear").addEventListener("click", () => {
 // O exercício
 $("exercicio").addEventListener("submit", (ev) => {
   ev.preventDefault();
-  const ler = (id) => parseFloat($(id).value.replace(",", ".")), a = ler("r-media"), b = ler("r-mediana");
+  const a = ler("r-media"), b = ler("r-mediana");
   const okA = Math.abs(a - 29.6) < 0.5, okB = b === 2, p = $("r-texto");
   p.className = "saida " + (okA && okB ? "certo" : "errado");
   p.textContent = okA && okB ? "Isso: média de 29,6 dias e mediana de 2."

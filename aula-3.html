@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quem foi ouvido, e com que margem: aula 3</title>
+<meta name="description" content="Aula interativa sobre amostra, sorteio, viés e margem de erro, com a renda dos municípios do Censo 2022 e a PNAD Contínua.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="pagina">
+<header><a href="index.html">Leia o número antes de decidir</a><a href="checklist.html">Checklist</a></header>
+<main>
+<h1>Quem foi ouvido, e com que margem</h1>
+<p class="abre">Muita gente respondeu. Basta?</p>
+<p>No terceiro trimestre de 2026, a PNAD Contínua do IBGE ouviu 533 mil pessoas e falou de 214 milhões. É uma em cada 401. Já uma enquete aberta na internet pode ter um milhão de respostas e não falar de ninguém além de quem respondeu. A diferença está em <strong>como</strong> as pessoas foram escolhidas.</p>
+
+<h2>Sortear funciona</h2>
+<p>O Censo 2022 dá a renda média do responsável pelo domicílio em cada um dos <span class="num">5.570</span> municípios. A média deles é <span class="num">R$&nbsp;2.094</span>. Como sabemos a resposta certa, dá para testar o sorteio: cada ponto é uma amostra nova, com a média que ela deu.</p>
+<div class="quadro">
+<div class="opcoes" role="radiogroup" aria-label="Tamanho da amostra"><label><input type="radio" name="n" value="30">30 municípios</label><label><input type="radio" name="n" value="100" checked>100 municípios</label><label><input type="radio" name="n" value="300">300 municípios</label></div>
+<svg id="sorteio" viewBox="0 0 600 250" role="img" aria-label="Média de cada amostra sorteada, ao lado da média verdadeira"></svg>
+<div class="botoes"><button class="forte" id="sortear" type="button">Sortear 20 amostras</button><button id="faceis" type="button">Ouvir só cidades grandes</button><button id="limpar" type="button">Limpar</button></div>
+<p class="saida" id="s-texto" aria-live="polite"></p>
+</div>
+<p>Cada sorteio dá um valor um pouco diferente, e todos rondam o certo. Com amostras maiores, os pontos se juntam. Esse vaivém é a <strong>margem de erro</strong>.</p>
+<p>Agora use o botão das cidades grandes. São as 319 com mais de 100 mil habitantes, todas elas, sem sorteio. É mais do que a maior amostra, e o resultado passa longe: R$&nbsp;3.032. Ouvir mais gente do mesmo tipo não conserta a escolha. Só dá mais confiança no número errado.</p>
+<p class="nota">Aqui cada município vale o mesmo, do menor a São Paulo. Por isso R$&nbsp;2.094 não é a renda média do responsável no Brasil.</p>
+
+<h2>Quem ficou de fora?</h2>
+<p>Na aula 1, 91 escolas não tinham resultado, e a média não falava delas. Numa pesquisa de satisfação acontece o mesmo com quem não responde. Essa pessoa não disse que gostou. Não disse nada.</p>
+<p>A pergunta útil não é só quantos responderam. É <strong>se quem faltou é parecido com quem respondeu</strong>. Se a pesquisa foi por aplicativo, quem não tem celular ficou de fora, e talvez seja quem mais precisa do serviço.</p>
+
+<h2>Exercício</h2>
+<p>No Amapá, o rendimento médio do trabalho foi de R$&nbsp;3.139 no terceiro trimestre de 2026. Pela margem de erro da pesquisa, o valor pode estar entre R$&nbsp;2.838 e R$&nbsp;3.440, com 95% de confiança.</p>
+<div class="quadro"><svg id="margem" viewBox="0 0 600 110" role="img" aria-label="Intervalo de 2.838 a 3.440 reais, com a estimativa em 3.139 e a manchete em 3.100"></svg>
+<p>Uma manchete, inventada para este exercício, diz: “Renda no Amapá sobe de R$&nbsp;3.100 para R$&nbsp;3.139”. Dá para afirmar que subiu?</p>
+<div class="botoes" id="escolha"><button type="button" data-r="sim">Dá</button><button type="button" data-r="nao">Não dá</button></div><p class="saida" id="r-texto" aria-live="polite"></p></div>
+<p>E se a notícia fosse de R$&nbsp;2.500 para R$&nbsp;3.139? O que você perguntaria antes de comemorar?</p>
+<details><summary>Ver uma resposta possível</summary><p>A diferença agora é maior que a margem, então é um bom sinal. Mesmo assim falta a margem do primeiro número, que também veio de amostra, saber se os dois são do mesmo trimestre do ano e se a inflação foi descontada.</p></details>
+<p class="nota">Dados: IBGE, Censo 2022 e microdados da PNAD Contínua, 3º trimestre de 2026.</p>
+
+<h2>O que levar daqui</h2>
+<p>Duas perguntas do <a href="checklist.html">checklist</a>: “quem ficou de fora?” e “qual é a margem de erro?”.</p>
+<p>Para continuar lendo: <a href="https://theoalbuquerque.com.br/blog/amostragem-e-vieses/">amostragem e vieses</a>.</p>
+<p><a href="aula-4.html">Próxima aula: do número à decisão</a></p>
+</main>
+<footer>Théo Albuquerque de Paula, <a href="https://theoalbuquerque.com.br">theoalbuquerque.com.br</a>. Texto sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a>.</footer>
+</div>
+<script src="comum.js"></script>
+<script src="dados/aula_3.js"></script>
+<script src="aula-3.js"></script>
+</body>
+</html>

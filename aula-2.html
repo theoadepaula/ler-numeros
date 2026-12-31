@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparar com justiça: aula 2</title>
+<meta name="description" content="Aula interativa sobre total e taxa, inflação e época do ano, com o esgoto das capitais e o Fundo de Participação dos Municípios.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="pagina">
+<header><a href="index.html">Leia o número antes de decidir</a><a href="checklist.html">Checklist</a></header>
+<main>
+<h1>Comparar com justiça</h1>
+<p class="abre">Cresceu. Em relação a quê?</p>
+<p>Um número sozinho não é grande nem pequeno. Ele fica grande ou pequeno ao lado de outro, e é na escolha desse outro que a conversa se perde. Esta aula mostra três comparações que enganam: tamanhos diferentes, meses diferentes e reais de anos diferentes.</p>
+
+<h2>Total ou proporção?</h2>
+<p>Qual capital tem o maior problema com rede de esgoto? Mude a pergunta e veja a lista mudar.</p>
+<div class="quadro">
+<div class="opcoes" role="radiogroup" aria-label="Como comparar as capitais"><label><input type="radio" name="modo" value="total" checked>Quantas pessoas sem rede</label><label><input type="radio" name="modo" value="taxa">Que parte da população</label></div>
+<ol class="barras" id="capitais"></ol>
+<p class="saida" id="c-texto" aria-live="polite"></p>
+</div>
+<p>As duas listas estão certas. O <strong>total</strong> diz onde está mais gente, e serve para dividir dinheiro ou equipe. A <strong>proporção</strong> diz onde o serviço falha mais, e serve para comparar uma cidade com a outra. O erro é usar uma para responder à pergunta da outra.</p>
+<p class="nota">Conta aproximada: população do Censo 2022 vezes a parte não atendida com rede coletora em 2024. Quem usa fossa também aparece como sem rede. Dados: Ministério das Cidades (SINISA 2024) e IBGE.</p>
+
+<h2>Compare março com março</h2>
+<p>Em 2025, os municípios receberam R$&nbsp;22,1 bilhões do Fundo de Participação (FPM) em fevereiro e R$&nbsp;14,6 bilhões em março. Uma queda de um terço em um mês parece crise.</p>
+<p>Só que o repasse caiu nessa mesma passagem em 27 dos 29 anos desde 1997. É a época do ano. Para saber se março foi ruim, compare com o março anterior: em 2024 foram R$&nbsp;13,1 bilhões, então subiu.</p>
+<p>Antes de comparar, confira também se a definição é a mesma. Se o jeito de contar mudou no meio, você tem dois números diferentes com o mesmo nome.</p>
+
+<h2>Um real de 1997 não é um real de 2025</h2>
+<p>O FPM cresceu quantas vezes? Escolha o ano de partida e compare as duas respostas.</p>
+<div class="quadro">
+<label for="inicio" class="linha">Comparar 2025 com <b id="v-ano"></b></label><input type="range" id="inicio" min="0" max="26" value="0">
+<svg id="fpm" viewBox="0 0 600 250" role="img" aria-label="FPM por ano, em reais da época e em reais de dezembro de 2025"></svg>
+<div class="medidas duas"><div><b id="x-epoca"></b>em reais da época</div><div><b id="x-real" class="areia"></b>descontada a inflação</div></div>
+<p class="saida" id="i-texto" aria-live="polite"></p>
+</div>
+<p>Descontar a inflação é converter tudo para reais de um mesmo mês, aqui dezembro de 2025. A diferença cresce com a distância: em dois anos quase não aparece, em vinte muda a história.</p>
+<p class="nota">O ano de 2022 ficou de fora porque falta outubro no arquivo de origem, e setembro de 2024 foi corrigido porque veio em centavos. Dados: Tesouro Nacional e IPCA do IBGE. A conta, com o código, sai no artigo sobre deflação da série Limpar dados.</p>
+
+<h2>Exercício</h2>
+<p>A cidade A fez 500 atendimentos e tem 100 mil habitantes. A cidade B fez 300 e tem 40 mil. Quantos atendimentos por mil habitantes cada uma fez?</p>
+<form class="quadro" id="exercicio"><div class="campos"><label>Cidade A<input type="text" inputmode="decimal" id="r-a" autocomplete="off"></label><label>Cidade B<input type="text" inputmode="decimal" id="r-b" autocomplete="off"></label></div>
+<div class="botoes"><button class="forte" type="submit">Conferir</button></div><p class="saida" id="r-texto" aria-live="polite"></p></form>
+<p>A cidade B atende mais por habitante. Isso quer dizer que ela funciona melhor? Pense no que falta saber.</p>
+<details><summary>Ver uma resposta possível</summary><p>Ainda não dá para dizer. Falta saber se as duas contam atendimento do mesmo jeito, se o período é o mesmo e se a população da B precisa mais do serviço. Uma cidade com mais idosos, por exemplo, tende a procurar mais o posto de saúde.</p></details>
+
+<h2>O que levar daqui</h2>
+<p>Quatro perguntas do <a href="checklist.html">checklist</a>: “de onde veio e o que entra na conta?”, “é total ou é taxa?”, “a comparação é justa?” e “a inflação foi descontada?”.</p>
+<p>Para continuar lendo: <a href="https://theoalbuquerque.com.br/blog/dado-sem-denominador/">o dado sem denominador</a>.</p>
+<p><a href="aula-3.html">Próxima aula: quem foi ouvido, e com que margem</a></p>
+</main>
+<footer>Théo Albuquerque de Paula, <a href="https://theoalbuquerque.com.br">theoalbuquerque.com.br</a>. Texto sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a>.</footer>
+</div>
+<script src="comum.js"></script>
+<script src="dados/aula_2.js"></script>
+<script src="aula-2.js"></script>
+</body>
+</html>
